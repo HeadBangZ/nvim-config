@@ -74,15 +74,21 @@ map("n", "<leader>fr", fzf_action("resume"), { desc = "Fzf: [F]ind [R]esume" })
 map("n", "<leader>hc", fzf_action("command_history"), { desc = "Fzf: [H]istory [C]ommands" })
 map("n", "<leader>hs", fzf_action("search_history"), { desc = "Fzf: [H]istory [S]earch" })
 
-vim.keymap.set("n", "<leader>sl", function()
+-- a-z and A-Z marks only; <C-x> deletes the selected mark(s) and reloads the list
+map("n", "<leader>sm", function()
     local fzf = get_fzf()
     if fzf then
-        fzf.marks({ marks = "%l" })
+        fzf.marks({
+            marks = "%a",
+            actions = {
+                ["ctrl-x"] = {
+                    fn = function(selected, opts)
+                        require("fzf-lua.actions").mark_del(selected, opts)
+                        vim.cmd.redrawstatus()
+                    end,
+                    reload = true,
+                },
+            },
+        })
     end
-end, { desc = "Fzf: [S]earch [L]ocal [M]arks" })
-vim.keymap.set("n", "<leader>sg", function()
-    local fzf = get_fzf()
-    if fzf then
-        fzf.marks({ marks = "%u" })
-    end
-end, { desc = "Fzf: [S]earch [G]lobal [M]arks" })
+end, { desc = "Fzf: [S]earch [M]arks" })

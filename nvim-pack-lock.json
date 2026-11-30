@@ -1,15 +1,15 @@
 {
   "plugins": {
     "blink.cmp": {
-      "rev": "3d3631f641e6e9b60066f269f435d23c524ceeb0",
+      "rev": "775f04214f163b3f8e0f0e464b5b437a363485e4",
       "src": "https://github.com/Saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
+      "rev": "5c8115d95a46aaaf5097fb375d9ef934de0da8d4",
       "src": "https://github.com/Saghen/blink.lib"
     },
     "canola.nvim": {
-      "rev": "27f5078552b7183b6682fe43baa23133abc01ce2",
+      "rev": "454d7191388998395d3d3e769c94a6529ffe303d",
       "src": "https://forge.barrettruth.com/barrettruth/canola.nvim"
     },
     "claudecode.nvim": {
@@ -33,7 +33,7 @@
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
+      "rev": "166c03131e6a3528f692dd89f37668d991f17baa",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "mermaid.nvim": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/echasnovski/mini.pairs"
     },
     "neogit": {
-      "rev": "17929b7b0b9c05fe3dfc788fbba9881eb9c1cbec",
+      "rev": "dc6b89a38d9d96d4e8beaf2bb0221f909082bff7",
       "src": "https://github.com/NeogitOrg/neogit"
     },
     "nvim-highlight-colors": {
@@ -57,7 +57,7 @@
       "src": "https://github.com/kylechui/nvim-surround"
     },
     "nvim-treesitter": {
-      "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
+      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
@@ -74,7 +74,7 @@
       "src": "https://github.com/meanderingprogrammer/render-markdown.nvim"
     },
     "schemastore.nvim": {
-      "rev": "6ea42941864e28f59368480e071a84b16ae95bb4",
+      "rev": "b3025386000bbaacb3d63565011f33e726084116",
       "src": "https://github.com/b0o/schemastore.nvim"
     },
     "snacks.nvim": {

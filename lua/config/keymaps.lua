@@ -30,8 +30,7 @@ vim.keymap.set("n", "<Right>", ":vertical resize +2<CR>", opts)
 -- search and replace
 vim.keymap.set("v", "sr", [[:s/\%V]], { desc = "[R]ename [W]ithin [S]election" })
 
--- Marks
-vim.keymap.set("n", "<leader>sm", "<cmd>FzfLua marks<cr>", { desc = "Fzf: [S]earch [A]ll [M]arks" })
+-- Marks (<leader>sm picker lives in plugins/fzf.lua)
 vim.keymap.set("n", "<leader>cl", "<cmd>delmarks! | redrawstatus<cr>", { desc = "Marks: [C]lear [L]ocal" })
 vim.keymap.set("n", "<leader>cg", "<cmd>delmarks A-Z | redrawstatus<cr>", { desc = "Marks: [C]lear [G]lobal" })
 
