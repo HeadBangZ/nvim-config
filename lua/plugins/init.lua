@@ -1,6 +1,7 @@
 require("plugins.fzf")
 require("plugins.rendermarkdown")
 require("plugins.claude")
+require("plugins.copilot")
 require("plugins.neogit")
 require("plugins.diffview")
 require("plugins.insert")
