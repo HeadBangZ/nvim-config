@@ -47,10 +47,9 @@ end
 
 vim.lsp.config("copilot", {
     cmd = { "copilot-language-server", "--stdio" },
-    -- Only attach to normal file buffers (skip oil, terminals, etc.)
     root_dir = function(bufnr, on_dir)
         if vim.bo[bufnr].buftype == "" then
-            on_dir(vim.fs.root(bufnr, ".git") or vim.fn.getcwd())
+            on_dir(vim.fn.getcwd())
         end
     end,
     init_options = {
